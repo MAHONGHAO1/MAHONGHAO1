@@ -61,8 +61,13 @@
 ## 最近改动
 
 <!-- RECENT_UPDATES:START -->
+- 2026-12-04 · [Embodied-AI-Data-Processing-Platform v0.18.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.18.0) — What's Changed
 - 2026-11-22 · [Embodied-AI-Data-Processing-Platform v0.17.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.17.0) — v0.17.0 · 交付门禁与可安装性
-- 2026-11-20 · [Embodied-AI-Data-Processing-Platform v0.16.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.16.1) — v0.16.1 — 队列可见：运行诊断页直接看任务、取消与重试
-  - 2026-11-23 · [docs: humanize README and lock v0.17.0 evidence (#5)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/9d2fce8c2180c23fa05794f9798521dac648f5c9)
-  - 2026-11-23 · [chore: add ruff, pre-commit, and dependabot gates](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/e25d994daa5b12725ecc2c4d74f528582fc845d2)
+  - 2026-12-04 · [docs: add HuggingFace LeRobot v3.0 audit, prune docs, and release v0.18.0 README…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/c1d24526c170fa1150efdd221de1d04c0e68da1d)
+  - 2026-12-04 · [refactor: modularize business package, split App.tsx, and prep PyPI wheel](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/a3203b8fe9db10d75c4277bdffb086edd77a0e34)
+- 2026-11-22 · [agent-shared-workspace v0.1.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.1.0) — Agent Shared Workspace v0.1.0
+  - 2026-11-23 · [docs: state that --version is not in PyPI 0.1.0 yet](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/144fed16c87ce660e8493f8869f0f4f5068d1bea)
+  - 2026-11-23 · [refactor: keep one CLI source and install-first quick start (#1)](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/2324b96ddb44e06d91c1988d34f088c63e541f5a)
+
+（2026-12-04 12:24 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
