@@ -40,44 +40,49 @@ def fetch(url: str, token: str | None = None) -> object:
         return json.load(response)
 
 
+def _escape_md_link_text(text: str) -> str:
+    return text.replace("[", r"\[").replace("]", r"\]")
+
+
 def first_line(text: str, limit: int = 90) -> str:
     for line in (text or "").splitlines():
         line = line.strip().lstrip("#").strip()
-        if line and not line.startswith("[!"):
-            return line[:limit] + ("…" if len(line) > limit else "")
+        if not line or line.startswith("[!") or line.lower() in {"what's changed", "whats changed", "changelog"}:
+            continue
+        return line[:limit] + ("…" if len(line) > limit else "")
     return ""
 
 
-def build_items(token: str | None = None) -> tuple[list[str], int]:
+def build_items(token: str | None = None) -> tuple[list[str], bool]:
     lines: list[str] = []
-    successes = 0
     for repo in REPOS:
         short = repo.split("/", 1)[1]
         try:
-            releases = fetch(f"https://api.github.com/repos/{repo}/releases?per_page=3", token)
-            commits = fetch(f"https://api.github.com/repos/{repo}/commits?per_page=3", token)
-            successes += 1
+            releases = fetch(f"https://api.github.com/repos/{repo}/releases?per_page=2", token)
+            commits = fetch(f"https://api.github.com/repos/{repo}/commits?per_page=2", token)
         except Exception as exc:
-            lines.append(f"- `{short}` 取数失败：{exc}")
-            continue
+            print(f"{short} 取数失败：{exc}")
+            return [], False
 
         if releases:
             for item in releases[:2]:
                 published = (item.get("published_at") or "")[:10]
-                note = first_line(item.get("body", ""))
+                rel_name = (item.get("name") or "").strip()
+                tag_name = str(item.get("tag_name") or "")
+                note = rel_name if rel_name and rel_name != tag_name else first_line(item.get("body", ""))
                 suffix = f" — {note}" if note else ""
                 lines.append(
-                    f"- {published} · [{short} {item.get('tag_name')}]({item.get('html_url')}){suffix}"
+                    f"- {published} · [{short} {tag_name}]({item.get('html_url')}){suffix}"
                 )
         else:
-            lines.append(f"- `{short}` 还没有发布过 release")
+            lines.append(f"- `{short}` 暂未发布 release")
 
         for item in commits[:2]:
             detail = item.get("commit") or {}
             date = (detail.get("author") or {}).get("date", "")[:10]
-            message = first_line(detail.get("message", ""), 80)
-            lines.append(f"  - {date} · [{message}]({item.get('html_url')})")
-    return lines, successes
+            message = _escape_md_link_text(first_line(detail.get("message", ""), 80))
+            lines.append(f"- {date} · `{short}` · [{message}]({item.get('html_url')})")
+    return lines, True
 
 
 def _normalize_body(raw_block: str) -> list[str]:
@@ -104,9 +109,9 @@ def main() -> int:
     match = pattern.search(text)
     assert match is not None
 
-    new_lines, successes = build_items(token)
-    if successes == 0:
-        print("所有仓库取数失败，保留现有内容，跳过写入")
+    new_lines, all_ok = build_items(token)
+    if not all_ok:
+        print("存在仓库取数失败，保留现有内容，跳过写入")
         return 0
 
     old_body = _normalize_body(match.group(1))
@@ -120,7 +125,7 @@ def main() -> int:
         f"刷新脚本 `scripts/update_recent.py`）"
     )
     block = "\n".join([*new_body, "", footer])
-    updated = pattern.sub(f"{START}\n{block}\n{END}", text, count=1)
+    updated = pattern.sub(lambda _: f"{START}\n{block}\n{END}", text, count=1)
     README.write_text(updated, encoding="utf-8")
     print(f"已更新 RECENT_UPDATES，共 {len(new_body)} 行")
     return 0
