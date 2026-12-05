@@ -62,14 +62,14 @@
 ## 最近改动
 
 <!-- RECENT_UPDATES:START -->
+- 2026-12-05 · [Embodied-AI-Data-Processing-Platform v0.19.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.19.0) — What's Changed
 - 2026-12-04 · [Embodied-AI-Data-Processing-Platform v0.18.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.18.0) — What's Changed
-- 2026-11-22 · [Embodied-AI-Data-Processing-Platform v0.17.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.17.0) — v0.17.0 · 交付门禁与可安装性
-  - 2026-12-04 · [docs: add HuggingFace LeRobot v3.0 audit, prune docs, and release v0.18.0 README…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/c1d24526c170fa1150efdd221de1d04c0e68da1d)
-  - 2026-12-04 · [refactor: modularize business package, split App.tsx, and prep PyPI wheel](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/a3203b8fe9db10d75c4277bdffb086edd77a0e34)
+  - 2026-12-05 · [fix(fixtures): anchor root /data/ in .gitignore and track v0.19.0 fixture parque…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/624b7100fbe05b650b1f170af9884e75f0e1c75a)
+  - 2026-12-05 · [feat(v0.19.0): add --hf-repo direct check and physical signal rules (8/8 fixture…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/1b89a9e4b3ac0f73dde06fc1d761ba0f3815721e)
 - 2026-12-04 · [agent-shared-workspace v0.2.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.2.0) — What's New in v0.2.0
 - 2026-11-22 · [agent-shared-workspace v0.1.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.1.0) — Agent Shared Workspace v0.1.0
   - 2026-12-04 · [ci: add PyPI Trusted Publishing workflow](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/4ddc5a01cf287218ad9b15cb40514c0f586849e3)
   - 2026-12-04 · [Merge pull request #2 from MAHONGHAO1/feat/v2-desktop-compat-inbox](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/b5e3ee8d864fda377012fe38e652b21556e731bb)
 
-（2026-12-05 09:15 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-05 16:32 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
