@@ -2,7 +2,7 @@
 
 **具身智能数据工程 · 2027 届 · 上海应用技术大学 机器人工程**
 
-[![portfolio](https://img.shields.io/badge/portfolio-mahonghao1.github.io-1677ff.svg)](https://mahonghao1.github.io/) [![RoboData CI](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml) [![Agent Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml) [![PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg)](https://pypi.org/project/agent-shared-workspace/)
+[![portfolio](https://img.shields.io/badge/portfolio-mahonghao1.github.io-1677ff.svg)](https://mahonghao1.github.io/) [![RoboData CI](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml) [![RoboData PyPI](https://img.shields.io/pypi/v/robodata-workbench.svg?label=robodata-workbench)](https://pypi.org/project/robodata-workbench/) [![Agent Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml) [![PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
 
 目前在擎仓机器人（Quic Robot）做具身数据算法工程师，负责真机数采平台、数据质量门禁与上传链路。主做机器人演示数据从录制落盘到训练取数之间这一段——把缺路、跳帧、`NaN` 和格式漂移拦在进入训练集群之前。
 
@@ -17,9 +17,9 @@
 
 面向机器人演示数据的交付前质检门禁、LeRobot 转换器与本地工作台。
 
-- **轻量 CLI 内核（Python 3.10–3.12）**：无 Web 框架强制依赖，支持 `pip` 安装与 GitHub Action 一行接入（JUnit / SARIF 退出码门禁），可选 `[web]` 启用 React + FastAPI 本地可视化工作台。
+- **轻量 CLI 内核（Python 3.10–3.12）**：无 Web 框架强制依赖，已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install robodata-workbench`），支持 GitHub Action 一行接入（JUnit / SARIF 退出码门禁），可选 `[web]` 启用 React + FastAPI 本地可视化工作台。
 - **11 条确定性判据 + 独立验包**：覆盖帧索引连续性、时间戳单调/间隔、多相机解码与 PTS 映射、数值有限性；转换后使用官方 LeRobot 离线加载、DataLoader 批读取与 SHA-256 校验。
-- **公开数据集实测**：对 HuggingFace 三个完整 LeRobot v3.0 数据集（`lerobot/pusht`、`lerobot/svla_so101_pickplace`、`lerobot/aloha_sim_transfer_cube_human`，共 **306 条 Episode / 57,589 帧**）端到端实测通过，纯表检查 11.48 s、含全量视频解码 36.72 s（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)），6 个回归反例 6/6 命中。
+- **公开数据集实测**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，覆盖 7 种构型）**端到端实测通过，全量视频解码总耗时 60.70 s（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)），6 个回归反例 6/6 命中。
 - **在线交互页**：[四路相机时间轴与交付演示](https://mahonghao1.github.io/robodata/)（纯静态，无需安装）。
 
 ### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · PyPI 工程工具
