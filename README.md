@@ -6,7 +6,7 @@
 
 [![portfolio](https://img.shields.io/badge/portfolio-mahonghao1.github.io-16181b.svg)](https://mahonghao1.github.io/) [![RoboData CI](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml) [![RoboData PyPI](https://img.shields.io/pypi/v/robodata-workbench.svg?label=robodata-workbench)](https://pypi.org/project/robodata-workbench/) [![Agent Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml) [![PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
 
-目前在**擎仓机器人（Quic Robot）**担任具身数据算法工程师，负责真机数采平台、数据质量门禁与上传对账链路。
+目前在 **擎仓机器人（Quic Robot）** 担任具身数据算法工程师，负责真机数采平台、数据质量门禁与上传对账链路。
 
 - **个人主页与门禁交互演示**：[mahonghao1.github.io](https://mahonghao1.github.io/)（支持中 / EN 切换）· [RoboData 深度页](https://mahonghao1.github.io/robodata/)
 - **联系邮箱**：Mahonghao11@outlook.com
@@ -21,7 +21,7 @@
 
 - **轻量 CLI 内核 + 直连 HuggingFace**：无 Web 框架强制依赖，已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install robodata-workbench`），支持 `robodata check --hf-repo <owner/repo>` 一键拉取抽检与 GitHub Action 门禁接入（JUnit / SARIF 退出码），可选 `[web]` 启用 React + FastAPI 本地工作台。
 - **13 条确定性判据 + 8/8 反例集**：覆盖表格结构、采样时钟、多相机视频解码与 PTS 对齐，以及真机物理信号检测（`signal_non_static` 整段死锁空录、`signal_step_spike` 单帧孤立毛刺回跳）；转换产物经官方 LeRobot 离线加载、DataLoader 批读取与 SHA-256 校验。
-- **公开数据集实测与毛刺捕获**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，7 种构型）**端到端实测：全部 329 条机械臂轨迹 0 误报，并在社区灵巧手触觉集中真实抓出 **3 处单帧传感器跳变毛刺**（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)）。
+- **公开数据集实测与毛刺捕获**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，7 种构型）** 端到端实测：全部 329 条机械臂轨迹 0 误报，并在社区灵巧手触觉集中真实抓出 **3 处单帧传感器跳变毛刺**（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)）。
 
 ### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · v0.2.0（多 Agent 共享记忆插件）
 
