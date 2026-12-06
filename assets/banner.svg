@@ -29,7 +29,7 @@
 
   <!-- Cell 1 -->
   <text x="606" y="78" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PYPI FLAGSHIP</text>
-  <text x="606" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">v1.0.0</text>
+  <text x="606" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">v1.0.1</text>
   <text x="606" y="117" fill="#184a84" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5">robodata-workbench</text>
 
   <!-- Cell 2 -->
@@ -38,9 +38,9 @@
   <text x="774" y="117" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5">公开数据集 / 实测总帧数</text>
 
   <!-- Cell 3 -->
-  <text x="606" y="148" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">DETERMINISTIC GATE</text>
-  <text x="606" y="171" fill="#c43c1c" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">17 Checks · 8/8</text>
-  <text x="606" y="187" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5">含死锁与单帧毛刺检测</text>
+  <text x="606" y="148" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PUSHT ABLATION (50 SEEDS)</text>
+  <text x="606" y="171" fill="#c43c1c" font-family="Consolas, 'JetBrains Mono', monospace" font-size="15.5" font-weight="700">12.5% → 58.8%</text>
+  <text x="606" y="187" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5">清洗后峰值覆盖提升 4.7×</text>
 
   <!-- Cell 4 -->
   <text x="774" y="148" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PORTFOLIO &amp; LAB</text>

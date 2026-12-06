@@ -15,13 +15,13 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.0.0（具身数据极速体检与洗片工作台）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.0.1（具身数据极速体检与洗片工作台）
 
 面向具身智能 / VLA 团队的全格式零拷贝数据体检仪、可视化掐头去尾剪辑台与 LeRobot v3.0 洗练工作台。
 
-- **全格式零拷贝秒开 + `robodata open`**：支持 **LeRobot v2/v3**、**HuggingFace 仓库**、**ALOHA/Robomimic/自定义 `.hdf5`** 与 **ROS 2 `.mcap`**（纯 Python CDR 解析，免装 ROS 2），百条数据集首屏 `<800ms`、切集 `<50ms`；已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`，`robodata open demo` 一键体验）。
-- **17 项具身遥操作体检 + 剪映式单屏导播台**：基于 `Tailwind CSS + shadcn/ui + TanStack Query/Virtual + uPlot` 构建，涵盖 13 条确定性硬规则 + 4 项遥操作软指标（首尾静止死区自动标裁剪点、动作抖动 Jerk、夹爪抽搐、运动关联相机黑屏/冻帧），键盘流极速洗片，源目录 100% 只读，一键逻辑（~0.2s 硬链接）或物理转码统一导出标准 LeRobot v3.0。
-- **公开数据集实测与毛刺捕获**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，7 种构型）** 端到端实测：全部 329 条机械臂轨迹 0 误报，并在社区灵巧手触觉集中真实抓出 **3 处单帧传感器跳变毛刺**（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)）。
+- **全格式零拷贝秒开 + `robodata open`**：支持 **LeRobot v2/v3**、**HuggingFace 仓库**、**ALOHA/Robomimic/自定义 `.hdf5`** 与 **ROS 2 `.mcap`**（纯 Python CDR 解析，免装 ROS 2），9 个公开 HF 集 Stage 1 全部 `<500ms`、切集 `<50ms`；已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`，`robodata open demo` 一键体验）。
+- **闭环扩散策略清洗消融实证（RTX 3060 · 50-Seed PushT）**：在注入真实遥操故障的 `lerobot/pusht` 上，RoboData 两键自动洗片耗时 **6.81 秒**（零真值坏片捕获 **Precision 98.1% / F1 95.4%**，自动裁掉 2,800 发呆帧），相同 5,000 步预算下将闭环平均峰值覆盖率从 **12.5% → 58.8%（+46.3 pp，4.7×）**、成功率从 **0.0% → 14.0%**、动作抖动 Jerk 下降 **56%**（详见 [ABLATION_PUSHT.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/ABLATION_PUSHT.md)）。
+- **9 个公开 HuggingFace LeRobot v3.0 数据集 17 项实测**：对 **389 条轨迹 / 84,566 帧**全量扫描，揭露 **83/389 条轨迹（21.3%）**存在可无损裁掉的首尾静止死区（如官方 `svla_so101_pickplace` 可省 13.8%），并自动检出社区集相机黑屏/冻帧与单帧触觉毛刺（详见 [PUBLIC_STUDIO_AUDIT.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/PUBLIC_STUDIO_AUDIT.md)）。
 
 ### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · v0.2.1（多 Agent 共享记忆插件）
 
