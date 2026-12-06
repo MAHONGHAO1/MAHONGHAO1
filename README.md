@@ -15,11 +15,11 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.0.1（具身数据极速体检与洗片工作台）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.1.0（具身数据洗片、切子任务与安全合并工作台）
 
-面向具身智能 / VLA 团队的全格式零拷贝数据体检仪、可视化掐头去尾剪辑台与 LeRobot v3.0 洗练工作台。
+面向具身智能 / VLA / OpenPI 团队的全格式零拷贝数据体检仪、可视化剪辑切段台与 LeRobot v3.0 多批次安全合并工作台。
 
-- **全格式零拷贝秒开 + `robodata open`**：支持 **LeRobot v2/v3**、**HuggingFace 仓库**、**ALOHA/Robomimic/自定义 `.hdf5`** 与 **ROS 2 `.mcap`**（纯 Python CDR 解析，免装 ROS 2），9 个公开 HF 集 Stage 1 全部 `<500ms`、切集 `<50ms`；已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`，`robodata open demo` 一键体验）。
+- **真痛点闭环（零拷贝秒开 + 安全合并 + 切子任务 + 自动 `stats.json`）**：支持 **LeRobot v2/v3**、**HuggingFace**、**HDF5** 与 **ROS 2 `.mcap`**（9 个公开集首屏 `<500ms`）；新增 `robodata merge` 与 Studio 合并弹窗（支持相机重映射、严防 FPS/DoF 混脏、独立分片零拼接根治 LeRobot `#5576/#3177` `FrameTimestampError`），支持行内/批量改指令、`C` 键长轨迹切分子任务（独立子轨迹 / 长程按帧 `task_index` 双模式）与导出自动重算完整 `meta/stats.json`（含 `q01/q99` 与零方差防 NaN 预警）；已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`）。
 - **闭环扩散策略清洗消融实证（RTX 3060 · 50-Seed PushT）**：在注入真实遥操故障的 `lerobot/pusht` 上，RoboData 两键自动洗片耗时 **6.81 秒**（零真值坏片捕获 **Precision 98.1% / F1 95.4%**，自动裁掉 2,800 发呆帧），相同 5,000 步预算下将闭环平均峰值覆盖率从 **12.5% → 58.8%（+46.3 pp，4.7×）**、成功率从 **0.0% → 14.0%**、动作抖动 Jerk 下降 **56%**（详见 [ABLATION_PUSHT.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/ABLATION_PUSHT.md)）。
 - **9 个公开 HuggingFace LeRobot v3.0 数据集 17 项实测**：对 **389 条轨迹 / 84,566 帧**全量扫描，揭露 **83/389 条轨迹（21.3%）**存在可无损裁掉的首尾静止死区（如官方 `svla_so101_pickplace` 可省 13.8%），并自动检出社区集相机黑屏/冻帧与单帧触觉毛刺（详见 [PUBLIC_STUDIO_AUDIT.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/PUBLIC_STUDIO_AUDIT.md)）。
 
