@@ -15,12 +15,12 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v0.19.1（具身数据质检旗舰）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.0.0（具身数据极速体检与洗片工作台）
 
-面向机器人演示数据的交付前质检门禁、LeRobot 转换器与本地工作台。
+面向具身智能 / VLA 团队的全格式零拷贝数据体检仪、可视化掐头去尾剪辑台与 LeRobot v3.0 洗练工作台。
 
-- **轻量 CLI 内核 + 直连 HuggingFace**：无 Web 框架强制依赖，已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install robodata-workbench`），支持 `robodata check --hf-repo <owner/repo>` 一键拉取抽检与 GitHub Action 门禁接入（JUnit / SARIF 退出码），可选 `[web]` 启用 React + FastAPI 本地工作台。
-- **13 条确定性判据 + 8/8 反例集**：覆盖表格结构、采样时钟、多相机视频解码与 PTS 对齐，以及真机物理信号检测（`signal_non_static` 整段死锁空录、`signal_step_spike` 单帧孤立毛刺回跳）；转换产物经官方 LeRobot 离线加载、DataLoader 批读取与 SHA-256 校验。
+- **全格式零拷贝秒开 + `robodata open`**：支持 **LeRobot v2/v3**、**HuggingFace 仓库**、**ALOHA/Robomimic/自定义 `.hdf5`** 与 **ROS 2 `.mcap`**（纯 Python CDR 解析，免装 ROS 2），百条数据集首屏 `<800ms`、切集 `<50ms`；已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`，`robodata open demo` 一键体验）。
+- **17 项具身遥操作体检 + 剪映式单屏导播台**：基于 `Tailwind CSS + shadcn/ui + TanStack Query/Virtual + uPlot` 构建，涵盖 13 条确定性硬规则 + 4 项遥操作软指标（首尾静止死区自动标裁剪点、动作抖动 Jerk、夹爪抽搐、运动关联相机黑屏/冻帧），键盘流极速洗片，源目录 100% 只读，一键逻辑（~0.2s 硬链接）或物理转码统一导出标准 LeRobot v3.0。
 - **公开数据集实测与毛刺捕获**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，7 种构型）** 端到端实测：全部 329 条机械臂轨迹 0 误报，并在社区灵巧手触觉集中真实抓出 **3 处单帧传感器跳变毛刺**（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)）。
 
 ### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · v0.2.1（多 Agent 共享记忆插件）
