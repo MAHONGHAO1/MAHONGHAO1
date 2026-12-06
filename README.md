@@ -62,14 +62,14 @@
 ## 最近改动
 
 <!-- RECENT_UPDATES:START -->
-- 2026-12-06 · [Embodied-AI-Data-Processing-Platform v0.19.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.19.1) — v0.19.1 — PyPI Runtime Isolation, HF Hub & Signal Hardening, UI/Doc Fixes
-- 2026-12-05 · [Embodied-AI-Data-Processing-Platform v0.19.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v0.19.0) — v0.19.0 — HuggingFace Direct Check & Physical Signal Rules
-- 2026-12-06 · `Embodied-AI-Data-Processing-Platform` · [fix(v0.19.1): isolate PyPI runtime paths, harden HF Hub & signal rules, fix web/…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/eaf9f96cd8d9947f9e6880df0c75b841825e80f8)
-- 2026-12-05 · `Embodied-AI-Data-Processing-Platform` · [fix(fixtures): anchor root /data/ in .gitignore and track v0.19.0 fixture parque…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/624b7100fbe05b650b1f170af9884e75f0e1c75a)
+- 2026-12-06 · [Embodied-AI-Data-Processing-Platform v1.0.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.0.1) — RoboData v1.0.1 · Wheel Frontend Bundling & 21 Red-Team Reliability Fixes
+- 2026-12-06 · [Embodied-AI-Data-Processing-Platform v1.0.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.0.0) — RoboData v1.0.0 · Zero-Copy Studio Workbench (LeRobot, HDF5, ROS 2 MCAP)
+- 2026-12-06 · `Embodied-AI-Data-Processing-Platform` · [fix(build): hoist hatch artifacts to global \[tool.hatch.build\] so sdist and whee…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/1aac6272221ef8d2e04a5aaea42a91a123a4c225)
+- 2026-12-06 · `Embodied-AI-Data-Processing-Platform` · [fix(studio): v1.0.1 resolve 21 red-team P0/P1/P2 findings and bundle frontend wh…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/53059dcc18484b0a5058b3b701e2a71c6323f7e8)
 - 2026-12-06 · [agent-shared-workspace v0.2.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.2.1) — v0.2.1 — Binary UTF-8/Dual-Framing MCP, Scoped Git Lock Safety & Atomic Writes
 - 2026-12-04 · [agent-shared-workspace v0.2.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.2.0) — What's New in v0.2.0
 - 2026-12-06 · `agent-shared-workspace` · [release: v0.2.1 — harden MCP UTF-8/dual-framing, scoped Git lock safety, atomic …](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/5adaa8771cb4a13b816ed3418d242b8522b992a2)
 - 2026-12-04 · `agent-shared-workspace` · [ci: add PyPI Trusted Publishing workflow](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/4ddc5a01cf287218ad9b15cb40514c0f586849e3)
 
-（2026-12-06 02:20 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-06 08:58 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
