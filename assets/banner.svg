@@ -29,7 +29,7 @@
 
   <!-- Cell 1 -->
   <text x="606" y="78" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PYPI FLAGSHIP</text>
-  <text x="606" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">v0.19.0</text>
+  <text x="606" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">v0.19.1</text>
   <text x="606" y="117" fill="#184a84" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5">robodata-workbench</text>
 
   <!-- Cell 2 -->

@@ -15,7 +15,7 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v0.19.0（具身数据质检旗舰）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v0.19.1（具身数据质检旗舰）
 
 面向机器人演示数据的交付前质检门禁、LeRobot 转换器与本地工作台。
 
@@ -23,7 +23,7 @@
 - **13 条确定性判据 + 8/8 反例集**：覆盖表格结构、采样时钟、多相机视频解码与 PTS 对齐，以及真机物理信号检测（`signal_non_static` 整段死锁空录、`signal_step_spike` 单帧孤立毛刺回跳）；转换产物经官方 LeRobot 离线加载、DataLoader 批读取与 SHA-256 校验。
 - **公开数据集实测与毛刺捕获**：对 HuggingFace 官方与社区共 **9 个公开 LeRobot v3.0 数据集（389 条 Episode / 84,566 帧，7 种构型）** 端到端实测：全部 329 条机械臂轨迹 0 误报，并在社区灵巧手触觉集中真实抓出 **3 处单帧传感器跳变毛刺**（详情见 [CASE_STUDY.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/CASE_STUDY.md)）。
 
-### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · v0.2.0（多 Agent 共享记忆插件）
+### [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) · v0.2.1（多 Agent 共享记忆插件）
 
 给多个 Coding Agent（Codex / Claude Code / Antigravity / Cursor）共用的一套纯文本共享记忆层：Markdown 单一真相源 + 零外部依赖 CLI（`fcntl` / `msvcrt` 跨进程排他锁）+ MCP stdio Server + Claude 插件 / `npx skills` 四端安装，已发布到 [PyPI](https://pypi.org/project/agent-shared-workspace/)。
 
