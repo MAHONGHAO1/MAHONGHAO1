@@ -15,7 +15,7 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.3.0（三端具身数据 4 步体检洗片、切子任务与安全合并工作台）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.3.1（三端具身数据 4 步体检洗片、切子任务与安全合并工作台）
 
 面向具身智能 / VLA / OpenPI 团队的全格式零拷贝数据体检仪、4 步引导式洗片台（含一键切换专业模式，适配 16:9 宽屏与 9:16 竖屏）与 LeRobot v3.0 多批次安全合并工作台（**Windows / macOS Apple Silicon / Ubuntu 桌面与无头 SSH 服务器** 三端 CI 全绿验证）。
 
