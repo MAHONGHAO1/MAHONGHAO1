@@ -62,14 +62,14 @@
 ## 最近改动
 
 <!-- RECENT_UPDATES:START -->
-- 2026-12-06 · [Embodied-AI-Data-Processing-Platform v1.2.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.2.0) — RoboData Studio v1.2.0
-- 2026-12-06 · [Embodied-AI-Data-Processing-Platform v1.1.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.1.1) — RoboData Studio v1.1.1 — Red-Team Hardening across tasks.parquet, Merge, Export & UI
-- 2026-12-06 · `Embodied-AI-Data-Processing-Platform` · [ci(release): auto-publish PyPI and GitHub Release on v* tags](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/c2cc161a321e928ca78e4f33103acd36cd74ce8c)
-- 2026-12-06 · `Embodied-AI-Data-Processing-Platform` · [fix(macos): support Darwin ps process identity (no /proc) and EPERM on killpg](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/754c5c00fc3be42fdde2193f3885434fec0aba0a)
+- 2026-12-08 · [Embodied-AI-Data-Processing-Platform v1.4.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.4.0) — RoboData Studio v1.4.0
+- 2026-12-07 · [Embodied-AI-Data-Processing-Platform v1.3.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v1.3.1) — RoboData Studio v1.3.1
+- 2026-12-08 · `Embodied-AI-Data-Processing-Platform` · [test(ci): mount temp dist dir in browser cache test so bare CI runners without n…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/66905619b58821efd8855b750008184f9bd6da64)
+- 2026-12-08 · `Embodied-AI-Data-Processing-Platform` · [feat(upgrade): auto-clean stale caches on version bump, disable HTML cache, show…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/04045ee1a368cbf99c2e52d757a09a69bfce7b59)
 - 2026-12-06 · [agent-shared-workspace v0.2.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.2.1) — v0.2.1 — Binary UTF-8/Dual-Framing MCP, Scoped Git Lock Safety & Atomic Writes
 - 2026-12-04 · [agent-shared-workspace v0.2.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.2.0) — What's New in v0.2.0
 - 2026-12-06 · `agent-shared-workspace` · [release: v0.2.1 — harden MCP UTF-8/dual-framing, scoped Git lock safety, atomic …](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/5adaa8771cb4a13b816ed3418d242b8522b992a2)
 - 2026-12-04 · `agent-shared-workspace` · [ci: add PyPI Trusted Publishing workflow](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/4ddc5a01cf287218ad9b15cb40514c0f586849e3)
 
-（2026-12-07 09:57 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-08 11:55 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
