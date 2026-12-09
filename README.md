@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://mahonghao1.github.io/">
-    <img src="assets/banner.svg" width="100%" alt="麻洪豪 · 具身智能数据工程" />
+    <img src="assets/banner.svg" width="100%" alt="mahonghao · 具身智能数据工程" />
   </a>
 </p>
 
