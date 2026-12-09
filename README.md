@@ -15,9 +15,9 @@
 
 ## 公开项目
 
-### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.3.1（三端具身数据 4 步体检洗片、切子任务与安全合并工作台）
+### [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · v1.3.1
 
-面向具身智能 / VLA / OpenPI 团队的全格式零拷贝数据体检仪、4 步引导式洗片台（含一键切换专业模式，适配 16:9 宽屏与 9:16 竖屏）与 LeRobot v3.0 多批次安全合并工作台（**Windows / macOS Apple Silicon / Ubuntu 桌面与无头 SSH 服务器** 三端 CI 全绿验证）。
+面向具身智能 / VLA / OpenPI 团队的全格式零拷贝数据体检仪、4 步引导式洗片台与 LeRobot v3.0 多批次安全合并工作台。
 
 - **4 步引导流水线 + 真痛点闭环（17 项实时看板 + 一键修好 + HTML 体检报告 + 安全合并 + 切子任务）**：默认清爽科技蓝灰 **4 步极简流水线**（导入对齐 → 体检洗片 → 任务指令与子任务切段 → 终检导出），内置综合评分环、三项核心质检维度条、质量分清洗前后分布柱状图、**17 项质检规则实时看板**、智能彩色视频进度条与**可打印 HTML 体检报告**，右上角一键切换**专业模式**（完整 uPlot 多轨波形与快捷键）；支持 **LeRobot v2/v3**、**HuggingFace**、**HDF5** 与 **ROS 2 `.mcap`**（1,000 条 / 100,000 帧首屏 **1.43s**、内存 **+38.3 MB**、切集 **0.12 ms**），内置可视化目录浏览、无头 SSH 转发提示、PyAV 视频兜底解码、`robodata merge`（根治 `#5576/#3177`）与导出重算 `meta/stats.json`，已发布至 [PyPI](https://pypi.org/project/robodata-workbench/)（`pip install "robodata-workbench[all]"`）。
 - **闭环扩散策略清洗消融实证（RTX 3060 · 50-Seed PushT）**：在注入真实遥操故障的 `lerobot/pusht` 上，RoboData 两键自动洗片耗时 **6.81 秒**（零真值坏片捕获 **Precision 98.1% / F1 95.4%**，自动裁掉 2,800 发呆帧），相同 5,000 步预算下将闭环平均峰值覆盖率从 **12.5% → 58.8%（+46.3 pp，4.7×）**、成功率从 **0.0% → 14.0%**、动作抖动 Jerk 下降 **56%**（详见 [ABLATION_PUSHT.md](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/blob/main/docs/ABLATION_PUSHT.md)）。
