@@ -1,1 +1,81 @@
+<p align="center">
+  <a href="https://mahonghao1.github.io/">
+    <img src="assets/banner.svg" width="100%" alt="MAHONGHAO — 本地开源工具与具身数据工程" />
+  </a>
+</p>
 
+[![展示官网](https://img.shields.io/badge/site-mahonghao1.github.io-16181b.svg)](https://mahonghao1.github.io/)
+[![RoboData PyPI](https://img.shields.io/pypi/v/robodata-workbench.svg?label=robodata-workbench)](https://pypi.org/project/robodata-workbench/)
+[![RoboData CI](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml)
+[![Shared Workspace PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
+[![Shared Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml)
+
+一线具身数据与多模态工程背景。平时写开源工具只盯着一类事：**那些看着不大、但天天坑掉半天时间的真麻烦**——比如几条带毛刺的机器人轨迹毁掉一整晚训练，或者同时开着三四个 Coding Agent 却互相失忆、反复踩同一个坑。
+
+所有工具都坚持同一条底线：**跑在你自己电脑上、不偷偷改原文件、不绑任何云平台、好不好用先拿真实数据和互动页说话。**
+
+- 互动展示官网（中 / EN，不用安装就能点着玩）：**[mahonghao1.github.io](https://mahonghao1.github.io/)**
+- 联系与交流：`Mahonghao11@outlook.com`
+
+---
+
+## 正在维护的两个主力工具
+
+### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) (`v2.3.1`)
+
+**别等显卡跑了一整晚，才发现机器人数据里混了坏片。**
+
+真机遥操每一条都是人戴着设备一条条采出来的。平时遇到 1 帧传感器毛刺、相机尾帧少 2 帧、或者镜头糊片，大多数脚本只能一刀切整条删掉；把两天采的 LeRobot 数据合一起还动不动炸时间戳。RoboData 跑在本地、绝不动源文件：
+
+- **能救尽量不删，真测过比全删强**：在 3D 双臂 ALOHA 上拿官方 LeRobot `ACTPolicy` 换 3 个种子重训，脏数据硬训最好只有 `20.0%`，有问题直接全删是 `42.0%`，而让 RoboData 花 `36.8 秒` 自动修好留下来能拉到 **`48.0%`**（三次实验每次都稳高 6 个百分点，全程均值 `39.2%` vs `30.8%`）。
+- **不折腾你的训练环境**：纯 Python 只读直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS（不用装 TensorFlow）、ROS 2 `.mcap` 和 ROS 1 `.bag`（不用装 ROS 1，录崩的残包也能救），9 个公开集都在半秒内打开。
+- **开箱即用，给外包和标注员也能直接点**：内置 23 项物理与视觉检查、四元数 SLERP / 控制滞后对齐、零代码网页自定义规则、`recipe.json` 团队接力，以及 Windows / macOS 双击启动图标。
+
+```bash
+uv tool install "robodata-workbench[all]" && robodata open demo
+```
+
+[看交互展示页与 4 赛道实测（不用装也能点波形）](https://mahonghao1.github.io/robodata/) · [GitHub 仓库](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · [PyPI](https://pypi.org/project/robodata-workbench/)
+
+---
+
+### 2. [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) (`v0.4.0`)
+
+**同时用几个 Coding Agent，别让它们各记各的、同一个坑踩三遍。**
+
+只要你在同一台电脑上混用 Codex、Claude Code、Antigravity、Cursor 或 DeepSeek Harness，很快就会发现昨天刚定位完的问题，换个 Agent 又从头踩一遍；真上向量数据库又变成黑盒，召回错了连改都没法改。
+
+这个工具用最朴素、透明的做法解决它：**所有长期记忆就是本地仓库里几份人能直接看懂、直接改的 Markdown，所有 Agent 通过同一个零依赖 CLI / MCP 读写，Git 负责留痕与回滚。**
+
+- **多 Agent 并发写不撕文件**：仅用 Python 标准库自带跨进程文件锁（Windows `msvcrt` / Linux & macOS `fcntl`），8 进程并发压测编号连续无冲突。
+- **记忆不发臭、不乱污染**：未确认的发现先进 `inbox` 收件箱，你点头后再提升成正式 `EXP-XXX` 踩坑条目；内置零缓存内存 BM25 + 中英同义词搜索与 `exp recommend`，还有 `brief`（给 Agent 省 Token 的冷启动包）和 `digest`（给人看的总览）双视图。
+- **四端一行接入**：支持 `uvx` MCP Server、`npx skills add`、Claude Code 插件与 `SessionStart`/`Stop` Hooks，以及 DeepSeek Harness。
+
+```bash
+uv tool install agent-shared-workspace && agent-workspace init --lang zh
+```
+
+[看交互展示页（点按体验多 Agent 接力与文件锁）](https://mahonghao1.github.io/workspace/) · [GitHub 仓库](https://github.com/MAHONGHAO1/agent-shared-workspace) · [PyPI](https://pypi.org/project/agent-shared-workspace/)
+
+---
+
+### 早期实验归档
+
+- **[Fund Lens](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform)** (`v0.6.2` · [静态演示](https://mahonghao1.github.io/demo/))：在写 RoboData 之前做的数据溯源练手项目——用来验证“每条数据先说清从哪来、不够算就老实标「不可用」而不是填 `0.00%` 糊弄过去”。纯本地离线样例，不连真实账户。
+
+---
+
+## 最近更新
+
+<!-- RECENT_UPDATES:START -->
+- 2026-12-11 · [Embodied-AI-Data-Processing-Platform v2.3.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.3.1) — RoboData Studio v2.3.1
+- 2026-12-11 · [Embodied-AI-Data-Processing-Platform v2.3.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.3.0) — RoboData Studio v2.3.0
+- 2026-12-11 · `Embodied-AI-Data-Processing-Platform` · [refactor(v2.3.1): harden code quality, unify post-remedy scoring, enforce <600 L…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/d3be75e4cf50590999d9873aada326f1a819e2b8)
+- 2026-12-11 · `Embodied-AI-Data-Processing-Platform` · [feat(v2.3.0): zero-CLI desktop launchers, team recipe handoff, zero-code custom …](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/18bfdd5e879ae65d7283a3243259ae48e0ad3eb4)
+- 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
+- 2026-12-11 · [agent-shared-workspace v0.3.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.3.0) — What's New in v0.3.0
+- 2026-12-11 · `agent-shared-workspace` · [Merge pull request #4 from MAHONGHAO1/feat/v0.4.0-dual-view](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/7b332c0204e302a14b1b82b5211603e306e0f81d)
+- 2026-12-11 · `agent-shared-workspace` · [fix: make pre-commit hook fall back to installed script path without pip install](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/9bcada90c8fcae2e4eafa3d2fbd176feaaa7b01e)
+
+（2026-12-12 06:40 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+<!-- RECENT_UPDATES:END -->

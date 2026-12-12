@@ -1,49 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 224" width="960" height="224" role="img" aria-label="麻洪豪 Honghao Ma — Embodied AI Data Engineering">
-  <rect x="0.75" y="0.75" width="958.5" height="222.5" rx="4" fill="#f4f1ea" stroke="#cfc8ba" stroke-width="1.5"/>
-  <rect x="0" y="0" width="960" height="5" fill="#16181b"/>
-  <rect x="0" y="0" width="148" height="5" fill="#c43c1c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-label="MAHONGHAO — 本地开源工具与具身数据工程">
+  <rect x="0.75" y="0.75" width="958.5" height="226.5" rx="6" fill="#f8f6f0" stroke="#d8d2c5" stroke-width="1.5"/>
+  <rect x="0" y="0" width="960" height="4" fill="#16181b"/>
+  <rect x="0" y="0" width="164" height="4" fill="#c43c1c"/>
 
-  <!-- Top Kicker -->
-  <text x="32" y="31" fill="#c43c1c" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.2">MONOGRAPH // 2027 B.ENG. ROBOTICS</text>
-  <text x="292" y="31" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11" letter-spacing="0.6">EMBODIED AI DATA INFRASTRUCTURE &amp; QUALITY GATES</text>
-  <text x="928" y="31" text-anchor="end" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="11">SHANGHAI · CN</text>
-  <line x1="32" y1="43" x2="928" y2="43" stroke="#d5cfc3" stroke-width="1"/>
+  <!-- Top Strip -->
+  <text x="36" y="32" fill="#c43c1c" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" font-weight="600">mahonghao1.github.io</text>
+  <text x="196" y="32" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12">本地开源工具 · 具身智能数据工程 · 多 Agent 协作</text>
+  <line x1="36" y1="45" x2="924" y2="45" stroke="#e2dcd0" stroke-width="1"/>
 
-  <!-- Left Identity Column -->
-  <text x="32" y="92" fill="#16181b" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800">麻洪豪</text>
-  <text x="150" y="91" fill="#3d4148" font-family="Consolas, 'JetBrains Mono', monospace" font-size="19" font-weight="600" letter-spacing="0.8">HONGHAO MA</text>
-
-  <text x="32" y="124" fill="#16181b" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600">具身智能数据算法工程师 · 真机遥操数采 / 交付前质检门禁 / LeRobot 工具链</text>
-  <text x="32" y="150" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">把缺路分片、PTS 漂移、关节死锁与单帧传感器毛刺拦在进入训练集群之前。</text>
-
-  <rect x="32" y="170" width="9" height="9" fill="#c43c1c"/>
-  <text x="48" y="179" fill="#3d4148" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12" font-weight="600">Quic Robot  ·  ex-Lightwheel  ·  ex-TeleAI  ·  ex-SenseTime</text>
+  <!-- Left Column -->
+  <text x="36" y="96" fill="#16181b" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="34" font-weight="800">MAHONGHAO</text>
+  <text x="36" y="132" fill="#23262b" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15.5" font-weight="600">把一线踩过的坑，写成跑在本地、开箱能用的小工具。</text>
+  <text x="36" y="158" fill="#595e66" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13">一边救回昂贵的机器人遥操数据，一边让多个 Coding Agent 不再重复踩坑。</text>
+  <text x="36" y="188" fill="#6b7078" font-family="Consolas, 'JetBrains Mono', monospace" font-size="12">Local-first  /  Read-only safe  /  MIT Open Source</text>
 
   <!-- Vertical Divider -->
-  <line x1="572" y1="56" x2="572" y2="202" stroke="#d5cfc3" stroke-width="1"/>
+  <line x1="564" y1="60" x2="564" y2="202" stroke="#e2dcd0" stroke-width="1"/>
 
-  <!-- Right 2x2 Telemetry Specification Grid -->
-  <rect x="592" y="58" width="336" height="140" fill="#fbfaf6" stroke="#d5cfc3" stroke-width="1"/>
-  <line x1="592" y1="128" x2="928" y2="128" stroke="#d5cfc3" stroke-width="1"/>
-  <line x1="760" y1="58" x2="760" y2="198" stroke="#d5cfc3" stroke-width="1"/>
+  <!-- Right 2x2 Telemetry Grid -->
+  <rect x="588" y="60" width="336" height="142" rx="4" fill="#ffffff" stroke="#ded8cc" stroke-width="1"/>
+  <line x1="588" y1="131" x2="924" y2="131" stroke="#e5dfd3" stroke-width="1"/>
+  <line x1="756" y1="60" x2="756" y2="202" stroke="#e5dfd3" stroke-width="1"/>
 
   <!-- Cell 1 -->
-  <text x="606" y="78" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PYPI FLAGSHIP</text>
-  <text x="606" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">v1.1.0</text>
-  <text x="606" y="117" fill="#184a84" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5">robodata-workbench</text>
+  <text x="604" y="81" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">RoboData</text>
+  <text x="604" y="104" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v2.3.1</text>
+  <text x="604" y="120" fill="#184a84" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">23 项具身质检 · 6 种格式</text>
 
   <!-- Cell 2 -->
-  <text x="774" y="78" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PUBLIC HF AUDIT</text>
-  <text x="774" y="101" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16" font-weight="700">9 / 84,566</text>
-  <text x="774" y="117" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5">公开数据集 / 实测总帧数</text>
+  <text x="772" y="81" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">3D ALOHA 闭环实测</text>
+  <text x="772" y="104" fill="#c43c1c" font-family="Consolas, 'JetBrains Mono', monospace" font-size="16.5" font-weight="700">20% → 48%</text>
+  <text x="772" y="120" fill="#595e66" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">3 种子均比直接全删高 +6 pp</text>
 
   <!-- Cell 3 -->
-  <text x="606" y="148" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PUSHT ABLATION (50 SEEDS)</text>
-  <text x="606" y="171" fill="#c43c1c" font-family="Consolas, 'JetBrains Mono', monospace" font-size="15.5" font-weight="700">12.5% → 58.8%</text>
-  <text x="606" y="187" fill="#555a62" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="10.5">清洗后峰值覆盖提升 4.7×</text>
+  <text x="604" y="152" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">Shared Workspace</text>
+  <text x="604" y="175" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v0.4.0</text>
+  <text x="604" y="191" fill="#184a84" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">零依赖多 Agent 共享记忆</text>
 
   <!-- Cell 4 -->
-  <text x="774" y="148" fill="#6c717a" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10" letter-spacing="0.6">PORTFOLIO &amp; LAB</text>
-  <text x="774" y="171" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="14" font-weight="700">mahonghao1</text>
-  <text x="774" y="187" fill="#184a84" font-family="Consolas, 'JetBrains Mono', monospace" font-size="10.5">.github.io</text>
+  <text x="772" y="152" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">网页互动展示</text>
+  <text x="772" y="175" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="14" font-weight="700">mahonghao1</text>
+  <text x="772" y="191" fill="#c43c1c" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">.github.io（不用装直接点）</text>
 </svg>
