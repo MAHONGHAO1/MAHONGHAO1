@@ -68,14 +68,14 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 ## 最近更新
 
 <!-- RECENT_UPDATES:START -->
+- 2026-12-12 · [Embodied-AI-Data-Processing-Platform v2.3.2](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.3.2) — RoboData Studio v2.3.2
 - 2026-12-11 · [Embodied-AI-Data-Processing-Platform v2.3.1](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.3.1) — RoboData Studio v2.3.1
-- 2026-12-11 · [Embodied-AI-Data-Processing-Platform v2.3.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.3.0) — RoboData Studio v2.3.0
-- 2026-12-11 · `Embodied-AI-Data-Processing-Platform` · [refactor(v2.3.1): harden code quality, unify post-remedy scoring, enforce <600 L…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/d3be75e4cf50590999d9873aada326f1a819e2b8)
-- 2026-12-11 · `Embodied-AI-Data-Processing-Platform` · [feat(v2.3.0): zero-CLI desktop launchers, team recipe handoff, zero-code custom …](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/18bfdd5e879ae65d7283a3243259ae48e0ad3eb4)
+- 2026-12-12 · `Embodied-AI-Data-Processing-Platform` · [chore(release): v2.3.2 repo declutter, zero-exemption code quality, and CI gover…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/5539442e54564b79ebae196f47afb5d286a7d04d)
+- 2026-12-12 · `Embodied-AI-Data-Processing-Platform` · [docs(readme): restore plain first-person bilingual READMEs for v2.3.1 and remove…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/17cc6126a3814347e4cb72cf4f8179a04189bc07)
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
 - 2026-12-11 · [agent-shared-workspace v0.3.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.3.0) — What's New in v0.3.0
+- 2026-12-12 · `agent-shared-workspace` · [docs(readme): refresh bilingual READMEs in plain human voice and link interactiv…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/e09c96092565c661c83c1721567a0ac9877e974a)
 - 2026-12-11 · `agent-shared-workspace` · [Merge pull request #4 from MAHONGHAO1/feat/v0.4.0-dual-view](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/7b332c0204e302a14b1b82b5211603e306e0f81d)
-- 2026-12-11 · `agent-shared-workspace` · [fix: make pre-commit hook fall back to installed script path without pip install](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/9bcada90c8fcae2e4eafa3d2fbd176feaaa7b01e)
 
-（2026-12-12 06:40 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-12 15:40 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
