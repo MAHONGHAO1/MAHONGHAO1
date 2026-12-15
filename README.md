@@ -68,14 +68,14 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 ## 最近更新
 
 <!-- RECENT_UPDATES:START -->
-- 2026-12-14 · [Embodied-AI-Data-Processing-Platform v2.4.4](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.4.4) — RoboData Studio v2.4.4
-- 2026-12-13 · [Embodied-AI-Data-Processing-Platform v2.4.3](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.4.3) — RoboData Studio v2.4.3
-- 2026-12-14 · `Embodied-AI-Data-Processing-Platform` · [release(v2.4.4): NAS/mount compatibility, async open/export with cancel, browse …](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/55f6cb417a3739346d3bdca803ef187f7aa78cbc)
-- 2026-12-13 · `Embodied-AI-Data-Processing-Platform` · [fix: harden OS desktop integration, UX guards, and studio logic (v2.4.3)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/c06f208bf73afb84cdc21c790cfb9ce19afe3b30)
+- 2026-12-15 · [Embodied-AI-Data-Processing-Platform v2.6.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.6.0) — RoboData Workbench v2.6.0 — Obsidian Workstation & Three.js 3D Pro Workbench
+- 2026-12-15 · [Embodied-AI-Data-Processing-Platform v2.5.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.5.0) — RoboData Studio v2.5.0
+- 2026-12-15 · `Embodied-AI-Data-Processing-Platform` · [feat(v2.6.0): unified obsidian workstation UI, resizable 3-pane Pro dock, and Th…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/564706b2faafa14bdf92f1c09408e835d2fc2661)
+- 2026-12-15 · `Embodied-AI-Data-Processing-Platform` · [fix(ci): target supported macos-15 runner image](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/d7a2ebeb32808522d5c69d5b91b1e0150c08ea89)
 - 2026-12-14 · [agent-shared-workspace v0.4.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.1) — What's New in v0.4.1
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
 - 2026-12-14 · `agent-shared-workspace` · [feat(v0.4.1): dual-mode compact handoffs, dual-table EXP guard, and status filte…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/186285e77f9d327e0f8ee3940f78fd4f56442318)
 - 2026-12-12 · `agent-shared-workspace` · [docs(readme): refresh bilingual READMEs in plain human voice and link interactiv…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/e09c96092565c661c83c1721567a0ac9877e974a)
 
-（2026-12-14 15:51 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-15 20:26 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
