@@ -24,7 +24,7 @@
 
   <!-- Cell 1 -->
   <text x="604" y="81" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">RoboData</text>
-  <text x="604" y="104" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v2.3.1</text>
+  <text x="604" y="104" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v2.4.4</text>
   <text x="604" y="120" fill="#184a84" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">23 项具身质检 · 6 种格式</text>
 
   <!-- Cell 2 -->
@@ -34,7 +34,7 @@
 
   <!-- Cell 3 -->
   <text x="604" y="152" fill="#6b7078" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">Shared Workspace</text>
-  <text x="604" y="175" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v0.4.0</text>
+  <text x="604" y="175" fill="#16181b" font-family="Consolas, 'JetBrains Mono', monospace" font-size="17" font-weight="700">v0.4.1</text>
   <text x="604" y="191" fill="#184a84" font-family="-apple-system, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="11">零依赖多 Agent 共享记忆</text>
 
   <!-- Cell 4 -->

@@ -21,7 +21,7 @@
 
 ## 正在维护的两个主力工具
 
-### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) (`v2.3.1`)
+### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) (`v2.4.4`)
 
 **别等显卡跑了一整晚，才发现机器人数据里混了坏片。**
 
@@ -39,7 +39,7 @@ uv tool install "robodata-workbench[all]" && robodata open demo
 
 ---
 
-### 2. [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) (`v0.4.0`)
+### 2. [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) (`v0.4.1`)
 
 **同时用几个 Coding Agent，别让它们各记各的、同一个坑踩三遍。**
 
