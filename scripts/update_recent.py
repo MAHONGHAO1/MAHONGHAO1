@@ -18,7 +18,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 REPOS = [
-    "MAHONGHAO1/Embodied-AI-Data-Processing-Platform",
+    "MAHONGHAO1/RoboData-Workbench",
+    "MAHONGHAO1/RoboCollect-Station",
     "MAHONGHAO1/agent-shared-workspace",
 ]
 START = "<!-- RECENT_UPDATES:START -->"

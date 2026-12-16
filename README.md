@@ -6,7 +6,8 @@
 
 [![展示官网](https://img.shields.io/badge/site-mahonghao1.github.io-16181b.svg)](https://mahonghao1.github.io/)
 [![RoboData PyPI](https://img.shields.io/pypi/v/robodata-workbench.svg?label=robodata-workbench)](https://pypi.org/project/robodata-workbench/)
-[![RoboData CI](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/actions/workflows/tests.yml)
+[![RoboData CI](https://github.com/MAHONGHAO1/RoboData-Workbench/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/RoboData-Workbench/actions/workflows/tests.yml)
+[![RoboCollect CI](https://github.com/MAHONGHAO1/RoboCollect-Station/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/RoboCollect-Station/actions/workflows/tests.yml)
 [![Shared Workspace PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
 [![Shared Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml)
 
@@ -19,9 +20,9 @@
 
 ---
 
-## 正在维护的两个主力工具
+## 正在维护的主力工具
 
-### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) × [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)
+### 1. [RoboData-Workbench](https://github.com/MAHONGHAO1/RoboData-Workbench) × [RoboCollect-Station](https://github.com/MAHONGHAO1/RoboCollect-Station)
 
 **别等显卡跑了一整晚，才发现机器人数据里混了坏片。**
 
@@ -36,7 +37,7 @@
 uv tool install "robodata-workbench[all]" && robodata open demo
 ```
 
-[看交互展示页与 4 赛道实测（不用装也能点波形）](https://mahonghao1.github.io/robodata/) · [GitHub 仓库](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) · [PyPI](https://pypi.org/project/robodata-workbench/)
+[看交互展示页与 4 赛道实测（不用装也能点波形）](https://mahonghao1.github.io/robodata/) · [RoboData-Workbench 仓库](https://github.com/MAHONGHAO1/RoboData-Workbench) · [RoboCollect-Station 仓库](https://github.com/MAHONGHAO1/RoboCollect-Station) · [PyPI](https://pypi.org/project/robodata-workbench/)
 
 ---
 
@@ -62,21 +63,25 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 
 ### 早期实验归档
 
-- **[Fund Lens](https://github.com/MAHONGHAO1/AI-Fund-Management-Platform)** (`v0.6.2` · [静态演示](https://mahonghao1.github.io/demo/))：在写 RoboData 之前做的数据溯源练手项目：逐只标出每个净值来自实时接口、回退源还是冻结快照，连同数据日期一起展示；收益与回撤全部由 Python 确定性计算，历史不够的指标单独标出。纯本地离线样例。
+- **[Fund Lens](https://github.com/MAHONGHAO1/Fund-Lens)** (`v0.6.2` · [静态演示](https://mahonghao1.github.io/demo/))：在写 RoboData 之前做的数据溯源练手项目：逐只标出每个净值来自实时接口、回退源还是冻结快照，连同数据日期一起展示；收益与回撤全部由 Python 确定性计算，历史不够的指标单独标出。纯本地离线样例。
 
 ---
 
 ## 最近更新
 
 <!-- RECENT_UPDATES:START -->
-- 2026-12-15 · [Embodied-AI-Data-Processing-Platform v2.6.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.6.0) — RoboData Workbench v2.6.0 — Obsidian Workstation & Three.js 3D Pro Workbench
-- 2026-12-15 · [Embodied-AI-Data-Processing-Platform v2.5.0](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/releases/tag/v2.5.0) — RoboData Studio v2.5.0
-- 2026-12-15 · `Embodied-AI-Data-Processing-Platform` · [feat(v2.6.0): unified obsidian workstation UI, resizable 3-pane Pro dock, and Th…](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/564706b2faafa14bdf92f1c09408e835d2fc2661)
-- 2026-12-15 · `Embodied-AI-Data-Processing-Platform` · [fix(ci): target supported macos-15 runner image](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform/commit/d7a2ebeb32808522d5c69d5b91b1e0150c08ea89)
+- 2026-12-16 · [RoboData-Workbench v2.6.2](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.2) — RoboData Studio v2.6.2
+- 2026-12-16 · [RoboData-Workbench v2.6.1](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.1) — RoboData Studio v2.6.1
+- 2026-12-16 · `RoboData-Workbench` · [release(v2.6.2): 50Hz bimanual motion-weighted lag detection & cohort-relative e…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/7a148ad5eefc82b60159f6acbfce5073b24bcea6)
+- 2026-12-16 · `RoboData-Workbench` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/f89ce6f29cdc4bd287087ac72e6b3127613e9360)
+- 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
+- 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
+- 2026-12-16 · `RoboCollect-Station` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/cf2896ffae3f1e7dc5af6332b59534887ed1e84f)
+- 2026-12-16 · `RoboCollect-Station` · [fix(ci): install \[camera\] extra in frontend-tests E2E and return HTTP 503 when c…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/02a186f7c0ab722b6a8f254906be6833ef9b71cc)
 - 2026-12-14 · [agent-shared-workspace v0.4.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.1) — What's New in v0.4.1
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
+- 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
 - 2026-12-14 · `agent-shared-workspace` · [feat(v0.4.1): dual-mode compact handoffs, dual-table EXP guard, and status filte…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/186285e77f9d327e0f8ee3940f78fd4f56442318)
-- 2026-12-12 · `agent-shared-workspace` · [docs(readme): refresh bilingual READMEs in plain human voice and link interactiv…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/e09c96092565c661c83c1721567a0ac9877e974a)
 
-（2026-12-15 20:26 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-16 07:46 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
