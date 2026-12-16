@@ -21,13 +21,14 @@
 
 ## 正在维护的两个主力工具
 
-### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) (`v2.4.4`)
+### 1. [RoboData](https://github.com/MAHONGHAO1/Embodied-AI-Data-Processing-Platform) × [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)
 
 **别等显卡跑了一整晚，才发现机器人数据里混了坏片。**
 
 真机遥操每一条都是人戴着设备一条条采出来的。平时遇到 1 帧传感器毛刺、相机尾帧少 2 帧、或者镜头糊片，大多数脚本只能一刀切整条删掉；把两天采的 LeRobot 数据合一起还动不动炸时间戳。RoboData 跑在本地、绝不动源文件：
 
-- **能救尽量不删，真测过比全删强**：在 3D 双臂 ALOHA 上拿官方 LeRobot `ACTPolicy` 换 3 个种子重训，脏数据硬训最好只有 `20.0%`，有问题直接全删是 `42.0%`，而让 RoboData 花 `36.8 秒` 自动修好留下来能拉到 **`48.0%`**（三次实验每次都稳高 6 个百分点，全程均值 `39.2%` vs `30.8%`）。
+- **能救尽量不删，真测过比全删强**：在 PushT 上拿官方 LeRobot `DiffusionPolicy` 换 3 个种子重训，让 RoboData 自动修好留下来，比“有问题直接全删”**IoU 高 19.3 个百分点**（95% CI 12.9–25.9，3 种子 × 50 回合配对）；在 3D 双臂 ALOHA 上把导出轨迹峰值加速度压低 57 倍。
+- **上游配套采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔边缘采集（MuJoCo 多臂多摄仿真），经 LeRobot 格式和双 MCP Server 直连 RoboData，一条指令跑通“采集 → 体检 → 修片 → 导出”。
 - **不折腾你的训练环境**：纯 Python 只读直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS（不用装 TensorFlow）、ROS 2 `.mcap` 和 ROS 1 `.bag`（不用装 ROS 1，录崩的残包也能救），9 个公开集都在半秒内打开。
 - **开箱即用，给外包和标注员也能直接点**：内置 23 项物理与视觉检查、四元数 SLERP / 控制滞后对齐、零代码网页自定义规则、`recipe.json` 团队接力，以及 Windows / macOS 双击启动图标。
 
@@ -39,7 +40,7 @@ uv tool install "robodata-workbench[all]" && robodata open demo
 
 ---
 
-### 2. [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace) (`v0.4.1`)
+### 2. [agent-shared-workspace](https://github.com/MAHONGHAO1/agent-shared-workspace)
 
 **同时用几个 Coding Agent，别让它们各记各的、同一个坑踩三遍。**
 
