@@ -28,7 +28,7 @@
 
 真机遥操每一条都是人戴着设备一条条采出来的。平时遇到 1 帧传感器毛刺、相机尾帧少 2 帧、或者镜头糊片，大多数脚本只能一刀切整条删掉；把两天采的 LeRobot 数据合一起还动不动炸时间戳。RoboData 跑在本地、绝不动源文件：
 
-- **能救尽量不删，真测过比全删强**：在 PushT 上拿官方 LeRobot `DiffusionPolicy` 换 3 个种子重训，让 RoboData 自动修好留下来，比“有问题直接全删”**IoU 高 19.3 个百分点**（95% CI 12.9–25.9，3 种子 × 50 回合配对），高精度推到位（IoU `≥95%`）比例从 `18.7%` 提到 **`48.7%`**（与全纯净数据持平）；在 3D 双臂 ALOHA 上，20k 步成功率由 `32.7%` 提至 **`46.7%`**（`+14.0pp`，`p = 0.001`），导出轨迹峰值加速度压低 57 倍。
+- **能救尽量不删，真测过比全删强**：在 PushT 上拿官方 LeRobot `DiffusionPolicy` 换 3 个种子重训，让 RoboData `v2.6.2` 自动修好留下来，比“有问题直接全删”**IoU 高 19.9 个百分点**（95% CI 13.9–25.8，3 种子 × 50 回合配对），高精度推到位（IoU `≥95%`）比例从 `18.7%` 提到 **`50.7%`**（略超全纯净数据上限 `48.7%`）；在 3D 双臂 ALOHA 上，20k 步成功率由 `32.7%` 提至 **`46.7%`**（`+14.0pp`，`p = 0.0015`），真机 SO-101 批次相对滞后对齐将动作区误差压至 **`4.68°`**（贴平纯净上限 `4.65°`），导出轨迹峰值加速度压低 57 倍。
 - **上游配套采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔边缘采集（8 项班前体检、MuJoCo 多臂多摄仿真），经 LeRobot 格式和双 MCP Server 直连 RoboData，一条指令跑通“采集 → 体检 → 修片 → 导出”。
 - **不折腾你的训练环境**：纯 Python 只读直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS（不用装 TensorFlow）、ROS 2 `.mcap` 和 ROS 1 `.bag`（不用装 ROS 1，录崩的残包也能救），9 个公开集都在半秒内打开。
 - **开箱即用，给外包和标注员也能直接点**：内置 23 项物理与视觉检查、四元数 SLERP / 控制滞后对齐、零代码网页自定义规则、`recipe.json` 团队接力，以及 Windows / macOS 双击启动图标。
@@ -72,16 +72,16 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 <!-- RECENT_UPDATES:START -->
 - 2026-12-16 · [RoboData-Workbench v2.6.2](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.2) — RoboData Studio v2.6.2
 - 2026-12-16 · [RoboData-Workbench v2.6.1](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.1) — RoboData Studio v2.6.1
+- 2026-12-16 · `RoboData-Workbench` · [docs: align repository URLs to RoboData-Workbench and bump Colab notebooks to v2…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/44a06fdfe07ce3f8f3916a3cb236babc74ddacc7)
 - 2026-12-16 · `RoboData-Workbench` · [release(v2.6.2): 50Hz bimanual motion-weighted lag detection & cohort-relative e…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/7a148ad5eefc82b60159f6acbfce5073b24bcea6)
-- 2026-12-16 · `RoboData-Workbench` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/f89ce6f29cdc4bd287087ac72e6b3127613e9360)
 - 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
 - 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
+- 2026-12-16 · `RoboCollect-Station` · [docs: point downstream sister links to RoboData-Workbench](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/c5162f717a26e0145ccf0d9f847d5a51fbd14218)
 - 2026-12-16 · `RoboCollect-Station` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/cf2896ffae3f1e7dc5af6332b59534887ed1e84f)
-- 2026-12-16 · `RoboCollect-Station` · [fix(ci): install \[camera\] extra in frontend-tests E2E and return HTTP 503 when c…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/02a186f7c0ab722b6a8f254906be6833ef9b71cc)
 - 2026-12-14 · [agent-shared-workspace v0.4.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.1) — What's New in v0.4.1
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
 - 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
 - 2026-12-14 · `agent-shared-workspace` · [feat(v0.4.1): dual-mode compact handoffs, dual-table EXP guard, and status filte…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/186285e77f9d327e0f8ee3940f78fd4f56442318)
 
-（2026-12-16 07:46 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-16 10:14 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
