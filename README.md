@@ -72,8 +72,8 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 <!-- RECENT_UPDATES:START -->
 - 2026-12-16 · [RoboData-Workbench v2.6.2](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.2) — RoboData Studio v2.6.2
 - 2026-12-16 · [RoboData-Workbench v2.6.1](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.1) — RoboData Studio v2.6.1
+- 2026-12-16 · `RoboData-Workbench` · [docs(benchmarks): sync complete 4-tier v2.6.2 3-seed & 2x2 orthogonal ablation r…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/6e253ba38440c8c82da8b8918c1f5443a3d74cc8)
 - 2026-12-16 · `RoboData-Workbench` · [docs: align repository URLs to RoboData-Workbench and bump Colab notebooks to v2…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/44a06fdfe07ce3f8f3916a3cb236babc74ddacc7)
-- 2026-12-16 · `RoboData-Workbench` · [release(v2.6.2): 50Hz bimanual motion-weighted lag detection & cohort-relative e…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/7a148ad5eefc82b60159f6acbfce5073b24bcea6)
 - 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
 - 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
 - 2026-12-16 · `RoboCollect-Station` · [docs: point downstream sister links to RoboData-Workbench](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/c5162f717a26e0145ccf0d9f847d5a51fbd14218)
@@ -83,5 +83,5 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 - 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
 - 2026-12-14 · `agent-shared-workspace` · [feat(v0.4.1): dual-mode compact handoffs, dual-table EXP guard, and status filte…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/186285e77f9d327e0f8ee3940f78fd4f56442318)
 
-（2026-12-16 10:14 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-16 12:33 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
