@@ -37,7 +37,7 @@
 uv tool install "robodata-workbench[all]" && robodata open demo
 ```
 
-[看交互展示页与 4 赛道实测（不用装也能点波形）](https://mahonghao1.github.io/robodata/) · [RoboData-Workbench 仓库](https://github.com/MAHONGHAO1/RoboData-Workbench) · [RoboCollect-Station 仓库](https://github.com/MAHONGHAO1/RoboCollect-Station) · [PyPI](https://pypi.org/project/robodata-workbench/)
+[看交互展示页与 7 赛道实测（不用装也能点波形）](https://mahonghao1.github.io/robodata/) · [RoboData-Workbench 仓库](https://github.com/MAHONGHAO1/RoboData-Workbench) · [RoboData 更新日志](https://github.com/MAHONGHAO1/RoboData-Workbench/blob/main/CHANGELOG.md) · [RoboCollect-Station 仓库](https://github.com/MAHONGHAO1/RoboCollect-Station) · [RoboCollect 更新日志](https://github.com/MAHONGHAO1/RoboCollect-Station/blob/main/CHANGELOG.md) · [PyPI](https://pypi.org/project/robodata-workbench/)
 
 ---
 
@@ -57,7 +57,7 @@ uv tool install "robodata-workbench[all]" && robodata open demo
 uv tool install agent-shared-workspace && agent-workspace init --lang zh
 ```
 
-[看交互展示页（点按体验多 Agent 接力与文件锁）](https://mahonghao1.github.io/workspace/) · [GitHub 仓库](https://github.com/MAHONGHAO1/agent-shared-workspace) · [PyPI](https://pypi.org/project/agent-shared-workspace/)
+[看交互展示页（点按体验多 Agent 接力与文件锁）](https://mahonghao1.github.io/workspace/) · [GitHub 仓库](https://github.com/MAHONGHAO1/agent-shared-workspace) · [更新日志](https://github.com/MAHONGHAO1/agent-shared-workspace/blob/main/CHANGELOG.md) · [PyPI](https://pypi.org/project/agent-shared-workspace/)
 
 ---
 
