@@ -11,9 +11,9 @@
 [![Shared Workspace PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
 [![Shared Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml)
 
-一线具身数据与多模态工程背景。平时写开源工具只盯着一类事：**那些看着不大、但天天坑掉半天时间的真麻烦**——比如几条带毛刺的机器人轨迹毁掉一整晚训练，或者同时开着三四个 Coding Agent 却互相失忆、反复踩同一个坑。
+一线具身数据与多模态工程背景。平时维护的开源工具聚焦两类高频工程问题：训练前清理和预标注机器人轨迹，以及让多个 Coding Agent 共享可读可改的纯文本记忆。
 
-所有工具都坚持同一条底线：**跑在你自己电脑上、不偷偷改原文件、不绑任何云平台、好不好用先拿真实数据和互动页说话。**
+全部工具在本地运行，默认只读打开源文件，输出保持开放标准格式，关键结论以实测数据和可复现实验支撑。
 
 - 互动展示官网（中 / EN，不用安装就能点着玩）：**[mahonghao1.github.io](https://mahonghao1.github.io/)**
 - 联系与交流：`Mahonghao11@outlook.com`
@@ -26,12 +26,12 @@
 
 **别等显卡跑了一整晚，才发现机器人数据里混了坏片。**
 
-真机遥操每一条都是人戴着设备一条条采出来的。平时遇到 1 帧传感器毛刺、相机尾帧少 2 帧、或者镜头糊片，大多数脚本只能一刀切整条删掉；把两天采的 LeRobot 数据合一起还动不动炸时间戳。RoboData 跑在本地、绝不动源文件：
+真机遥操每一条都需要人工在实体硬件上采集。遇上单帧毛刺、尾帧缺失或轻微失焦时，简单脚本往往整条丢弃，多天数据合并也容易触发时间戳错误。RoboData 在本地只读打开目录并完成修复与预标注：
 
-- **能救尽量不删，真测过比全删强**：在 PushT 上拿官方 LeRobot `DiffusionPolicy` 换 3 个种子重训，让 RoboData `v2.6.2` 自动修好留下来，比“有问题直接全删”**IoU 高 19.9 个百分点**（95% CI 13.9–25.8，3 种子 × 50 回合配对），高精度推到位（IoU `≥95%`）比例从 `18.7%` 提到 **`50.7%`**（略超全纯净数据上限 `48.7%`）；在 3D 双臂 ALOHA 上，20k 步成功率由 `32.7%` 提至 **`46.7%`**（`+14.0pp`，`p = 0.0015`），真机 SO-101 批次相对滞后对齐将动作区误差压至 **`4.68°`**（贴平纯净上限 `4.65°`），导出轨迹峰值加速度压低 57 倍。
-- **上游配套采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔边缘采集（8 项班前体检、MuJoCo 多臂多摄仿真），经 LeRobot 格式和双 MCP Server 直连 RoboData，一条指令跑通“采集 → 体检 → 修片 → 导出”。
-- **不折腾你的训练环境**：纯 Python 只读直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS（不用装 TensorFlow）、ROS 2 `.mcap` 和 ROS 1 `.bag`（不用装 ROS 1，录崩的残包也能救），9 个公开集都在半秒内打开。
-- **开箱即用，给外包和标注员也能直接点**：内置 23 项物理与视觉检查、四元数 SLERP / 控制滞后对齐、零代码网页自定义规则、`recipe.json` 团队接力，以及 Windows / macOS 双击启动图标。
+- **策略闭环实测**：PushT 上自动修复比直接全删 IoU 高 **19.9 pp**，高精度推到位比例从 `18.7%` 升至 **`50.7%`**；3D 双臂 ALOHA 成功率由 `32.7%` 提至 **`46.7%`**，真机 SO-101 动作区误差压至 **`4.68°`**，接近纯净上限 `4.65°`。完整配对检验与分种子统计见 [实验附录](https://github.com/MAHONGHAO1/RoboData-Workbench/blob/main/docs/BENCHMARKS_CLOUD.md)。
+- **4×4 Block-QA 与 3×3 VLM 预标注**：纯 NumPy 视觉质检在 945 条全帧序列上取得 **`97.90%`** 序列 AUC 与 **`99.19%`** 帧级 AUC，随机干扰坏格率由 `14.25%` 降至 **`0.83%`**；运动拐点采样搭配 CPU 谷值分工在 ~577 Token 下达到 **`78.70%`** 对齐边界命中率。
+- **上游采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔边缘采集，通过 LeRobot 格式和双 MCP Server 直连 RoboData，跑通「采集 → 体检 → 修片 → 预标注 → 导出」。
+- **6 格式纯 Python 只读**：直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS、ROS 2 `.mcap` 与 ROS 1 `.bag`，9 个公开集均在半秒内加载，配套 23 项物理视觉规则、零代码 JSON 规则与 `recipe.json` 团队接力。
 
 ```bash
 uv tool install "robodata-workbench[all]" && robodata open demo
@@ -49,8 +49,8 @@ uv tool install "robodata-workbench[all]" && robodata open demo
 
 这个工具用最朴素、透明的做法解决它：**所有长期记忆就是本地仓库里几份人能直接看懂、直接改的 Markdown，所有 Agent 通过同一个零依赖 CLI / MCP 读写，Git 负责留痕与回滚。**
 
-- **多 Agent 并发写不撕文件**：仅用 Python 标准库自带跨进程文件锁（Windows `msvcrt` / Linux & macOS `fcntl`），8 进程并发压测编号连续无冲突。
-- **记忆不发臭、不乱污染**：未确认的发现先进 `inbox` 收件箱，你点头后再提升成正式 `EXP-XXX` 踩坑条目；内置零缓存内存 BM25 + 中英同义词搜索与 `exp recommend`，还有 `brief`（给 Agent 省 Token 的冷启动包）和 `digest`（给人看的总览）双视图。
+- **并发写入安全**：仅用 Python 标准库自带跨进程文件锁，兼容 Windows `msvcrt` 与 Unix `fcntl`，8 进程并发压测编号连续无冲突。
+- **两阶段收件箱管理**：Agent 新发现的经验先落 `inbox`，人工确认后再提升为正式 `EXP-XXX`；内置零缓存内存 BM25 与中英同义词检索，提供面向 Agent 的 `brief` 与面向人类的 `digest` 双视图。
 - **四端一行接入**：支持 `uvx` MCP Server、`npx skills add`、Claude Code 插件与 `SessionStart`/`Stop` Hooks，以及 DeepSeek Harness。
 
 ```bash
