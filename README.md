@@ -72,16 +72,16 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 <!-- RECENT_UPDATES:START -->
 - 2026-12-16 · [RoboData-Workbench v2.6.2](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.2) — RoboData Studio v2.6.2
 - 2026-12-16 · [RoboData-Workbench v2.6.1](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.1) — RoboData Studio v2.6.1
-- 2026-12-21 · `RoboData-Workbench` · [docs(visuals): replace folded v2.4.4 bar charts with unified v2.6.2 multi-chart …](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/bca34f8411fd08b90974c3ff162ebc5196b884c5)
-- 2026-12-16 · `RoboData-Workbench` · [docs(benchmarks): sync complete 4-tier v2.6.2 3-seed & 2x2 orthogonal ablation r…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/6e253ba38440c8c82da8b8918c1f5443a3d74cc8)
+- 2026-12-26 · `RoboData-Workbench` · [docs: align v2.6.2/Block-QA numbers across CHANGELOG, ROADMAP, RULES, QC_BENCHMA…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/fa33448017ac15c6f38af1c211bbbd3923d40eca)
+- 2026-12-26 · `RoboData-Workbench` · [docs(changelog): unify 4-bucket Keep a Changelog format and fix KaTeX escapes](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/4402d0be16c11372cf0436a30b41f62064d485b1)
 - 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
 - 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
-- 2026-12-16 · `RoboCollect-Station` · [docs: point downstream sister links to RoboData-Workbench](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/c5162f717a26e0145ccf0d9f847d5a51fbd14218)
-- 2026-12-16 · `RoboCollect-Station` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/cf2896ffae3f1e7dc5af6332b59534887ed1e84f)
+- 2026-12-26 · `RoboCollect-Station` · [Merge remote-tracking branch 'origin/main'](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/9d7f15c95f4b46801f7892e3942e60d7fc3a7afb)
+- 2026-12-26 · `RoboCollect-Station` · [docs: sync ARCHITECTURE.md to v0.4.1 and finalize CHANGELOG heading](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/d0b17635c4f50ebdfe94c780495eb5d235b01238)
 - 2026-12-14 · [agent-shared-workspace v0.4.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.1) — What's New in v0.4.1
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
+- 2026-12-26 · `agent-shared-workspace` · [docs(changelog): standardize Keep a Changelog 4-bucket headings](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/b2e04f4dbef264b1abe347fbc0cc58bf97e5a380)
 - 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
-- 2026-12-14 · `agent-shared-workspace` · [feat(v0.4.1): dual-mode compact handoffs, dual-table EXP guard, and status filte…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/186285e77f9d327e0f8ee3940f78fd4f56442318)
 
-（2026-12-22 07:38 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-26 16:37 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
