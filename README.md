@@ -70,10 +70,10 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 ## 最近更新
 
 <!-- RECENT_UPDATES:START -->
+- 2026-12-29 · [RoboData-Workbench v2.7.0](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.7.0) — RoboData Studio v2.7.0
 - 2026-12-16 · [RoboData-Workbench v2.6.2](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.2) — RoboData Studio v2.6.2
-- 2026-12-16 · [RoboData-Workbench v2.6.1](https://github.com/MAHONGHAO1/RoboData-Workbench/releases/tag/v2.6.1) — RoboData Studio v2.6.1
-- 2026-12-26 · `RoboData-Workbench` · [docs: align v2.6.2/Block-QA numbers across CHANGELOG, ROADMAP, RULES, QC_BENCHMA…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/fa33448017ac15c6f38af1c211bbbd3923d40eca)
-- 2026-12-26 · `RoboData-Workbench` · [docs(changelog): unify 4-bucket Keep a Changelog format and fix KaTeX escapes](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/4402d0be16c11372cf0436a30b41f62064d485b1)
+- 2026-12-29 · `RoboData-Workbench` · [release(v2.7.0): 4x4 Block-QA, 3x3/1x3 VLM sampling, UI polish & 2-level MCAP](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/6a50baa432a4be3f6a859902129bc452982d9393)
+- 2026-12-29 · `RoboData-Workbench` · [chore(deps): bump the frontend-dependencies group across 1 directory with 15 upd…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/cddcd43e160cf8ede19e0d38b4b65b50041f0c8a)
 - 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
 - 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
 - 2026-12-26 · `RoboCollect-Station` · [Merge remote-tracking branch 'origin/main'](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/9d7f15c95f4b46801f7892e3942e60d7fc3a7afb)
@@ -83,5 +83,5 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 - 2026-12-26 · `agent-shared-workspace` · [docs(changelog): standardize Keep a Changelog 4-bucket headings](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/b2e04f4dbef264b1abe347fbc0cc58bf97e5a380)
 - 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
 
-（2026-12-26 16:37 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-29 08:27 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
