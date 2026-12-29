@@ -11,9 +11,9 @@
 [![Shared Workspace PyPI](https://img.shields.io/pypi/v/agent-shared-workspace.svg?label=agent-shared-workspace)](https://pypi.org/project/agent-shared-workspace/)
 [![Shared Workspace CI](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml/badge.svg)](https://github.com/MAHONGHAO1/agent-shared-workspace/actions/workflows/tests.yml)
 
-一线具身数据与多模态工程背景。平时维护的开源工具聚焦两类高频工程问题：训练前清理和预标注机器人轨迹，以及让多个 Coding Agent 共享可读可改的纯文本记忆。
+一线具身数据与多模态工程背景。平时维护的开源工具围绕同一条工程主线——**给高噪声 AI 工作流补上本地优先、确定性可审计的底座**：向上服务具身智能遥操数据的边缘采集与训练前清洗，横向服务多 Coding Agent 的纯文本共享记忆与人机交互提效。
 
-全部工具在本地运行，默认只读打开源文件，输出保持开放标准格式，关键结论以实测数据和可复现实验支撑。
+全部工具纯本地运行，默认只读打开源文件，输出保持开放标准格式，关键结论以实测数据和可复现实验支撑。
 
 - 互动展示官网（中 / EN，不用安装就能点着玩）：**[mahonghao1.github.io](https://mahonghao1.github.io/)**
 - 联系与交流：`Mahonghao11@outlook.com`
@@ -30,7 +30,7 @@
 
 - **策略闭环实测**：PushT 上自动修复比直接全删 IoU 高 **19.9 pp**，高精度推到位比例从 `18.7%` 升至 **`50.7%`**；3D 双臂 ALOHA 成功率由 `32.7%` 提至 **`46.7%`**，真机 SO-101 动作区误差压至 **`4.68°`**，接近纯净上限 `4.65°`。完整配对检验与分种子统计见 [实验附录](https://github.com/MAHONGHAO1/RoboData-Workbench/blob/main/docs/BENCHMARKS_CLOUD.md)。
 - **4×4 Block-QA 与 3×3 VLM 预标注**：纯 NumPy 视觉质检在 945 条全帧序列上取得 **`97.90%`** 序列 AUC 与 **`99.19%`** 帧级 AUC，随机干扰坏格率由 `14.25%` 降至 **`0.83%`**；运动拐点采样搭配 CPU 谷值分工在 ~577 Token 下达到 **`78.70%`** 对齐边界命中率。
-- **上游采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔边缘采集，通过 LeRobot 格式和双 MCP Server 直连 RoboData，跑通「采集 → 体检 → 修片 → 预标注 → 导出」。
+- **上游采集端 [RoboCollect](https://github.com/MAHONGHAO1/RoboCollect-Station)**：四层可插拔确定性边缘采集，工位录包走本地状态机与隔离写盘，可选通过双 MCP Server 串联盘前巡检与下游 RoboData 质检导出。
 - **6 格式纯 Python 只读**：直开 LeRobot v2/v3、HuggingFace、HDF5、RLDS、ROS 2 `.mcap` 与 ROS 1 `.bag`，9 个公开集均在半秒内加载，配套 23 项物理视觉规则、零代码 JSON 规则与 `recipe.json` 团队接力。
 
 ```bash
@@ -61,8 +61,9 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 
 ---
 
-### 早期实验归档
+### 工具插件与早期实验归档
 
+- **[antigravity-next-prompt-predictor](https://github.com/MAHONGHAO1/antigravity-next-prompt-predictor)** ([v0.4.3 预构建发行包](https://github.com/MAHONGHAO1/antigravity-next-prompt-predictor/releases/tag/v0.4.3))：Antigravity 右侧边栏 MCP App 效率插件，提供上下文自适应下一句预测、草稿关键词扩写与 6 键常用语键盘；零编译单包解压即装。
 - **[Fund Lens](https://github.com/MAHONGHAO1/Fund-Lens)** (`v0.6.2` · [静态演示](https://mahonghao1.github.io/demo/))：在写 RoboData 之前做的数据溯源练手项目：逐只标出每个净值来自实时接口、回退源还是冻结快照，连同数据日期一起展示；收益与回撤全部由 Python 确定性计算，历史不够的指标单独标出。纯本地离线样例。
 
 ---
