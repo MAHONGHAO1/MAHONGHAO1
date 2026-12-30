@@ -77,12 +77,12 @@ uv tool install agent-shared-workspace && agent-workspace init --lang zh
 - 2026-12-29 · `RoboData-Workbench` · [chore(deps): bump the frontend-dependencies group across 1 directory with 15 upd…](https://github.com/MAHONGHAO1/RoboData-Workbench/commit/cddcd43e160cf8ede19e0d38b4b65b50041f0c8a)
 - 2026-12-16 · [RoboCollect-Station v0.4.1](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.1) — RoboCollect Station v0.4.1
 - 2026-12-15 · [RoboCollect-Station v0.4.0](https://github.com/MAHONGHAO1/RoboCollect-Station/releases/tag/v0.4.0) — RoboCollect Station v0.4.0 — 3-Robot MuJoCo CAD & 3D Dark Workstation
-- 2026-12-26 · `RoboCollect-Station` · [Merge remote-tracking branch 'origin/main'](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/9d7f15c95f4b46801f7892e3942e60d7fc3a7afb)
-- 2026-12-26 · `RoboCollect-Station` · [docs: sync ARCHITECTURE.md to v0.4.1 and finalize CHANGELOG heading](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/d0b17635c4f50ebdfe94c780495eb5d235b01238)
+- 2026-12-29 · `RoboCollect-Station` · [docs(readme): clarify deterministic rig capture vs optional low-frequency MCP bo…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/f8c4b5af8002efdc9ea69dc11e81b1e1c1237199)
+- 2026-12-29 · `RoboCollect-Station` · [docs(readme): clarify deterministic rig capture vs optional low-frequency MCP bo…](https://github.com/MAHONGHAO1/RoboCollect-Station/commit/acb4f487f68afda544603b529e408a2f35165b07)
 - 2026-12-14 · [agent-shared-workspace v0.4.1](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.1) — What's New in v0.4.1
 - 2026-12-12 · [agent-shared-workspace v0.4.0](https://github.com/MAHONGHAO1/agent-shared-workspace/releases/tag/v0.4.0) — What's New in v0.4.0
 - 2026-12-26 · `agent-shared-workspace` · [docs(changelog): standardize Keep a Changelog 4-bucket headings](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/b2e04f4dbef264b1abe347fbc0cc58bf97e5a380)
 - 2026-12-16 · `agent-shared-workspace` · [docs: lead with strengths and measured results; replace defensive boundary secti…](https://github.com/MAHONGHAO1/agent-shared-workspace/commit/78b6b26e6c4ae70864c6e89b8ab11577852a5c54)
 
-（2026-12-29 08:27 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
+（2026-12-30 08:03 UTC 自动刷新；刷新脚本 `scripts/update_recent.py`）
 <!-- RECENT_UPDATES:END -->
